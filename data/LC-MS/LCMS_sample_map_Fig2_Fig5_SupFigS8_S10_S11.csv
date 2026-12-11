@@ -1,0 +1,215 @@
+sample_n,sample_id,order,name,system,generation,receiver,partner,ratio,ratio_paper,colony,time_h,protocol,chl_uM,heme_uM,arabinose_mM,atc_ng_ml,c4_condition,peakAreaTop,conc_mM_raw,conc_mM,below_LLOQ
+4,Sample_4,204,BPC_1_6h_0uM,monoculture,gen-2,BPC (NOM005),,,,1.0,6.0,dose-series,0.0,,,,,40139.5859,0.0485109027568479,0.0,True
+8,Sample_8,205,BPC_2_6h_0uM,monoculture,gen-2,BPC (NOM005),,,,2.0,6.0,dose-series,0.0,,,,,48171.3281,0.0913688034366245,0.0376589475977456,True
+12,Sample_12,203,BPC_3_6h_0uM,monoculture,gen-2,BPC (NOM005),,,,3.0,6.0,dose-series,0.0,,,,,43690.043,0.0678883182340017,0.014178462395122798,True
+24,Sample_24,209,BPC_1_18h_0uM,monoculture,gen-2,BPC (NOM005),,,,1.0,18.0,dose-series,0.0,,,,,157236.8281,0.6735778658853151,0.6198680100464362,False
+28,Sample_28,210,BPC_2_18h_0uM,monoculture,gen-2,BPC (NOM005),,,,2.0,18.0,dose-series,0.0,,,,,107416.2813,0.4067610439509113,0.3530511881120324,False
+32,Sample_32,211,BPC_3_18h_0uM,monoculture,gen-2,BPC (NOM005),,,,3.0,18.0,dose-series,0.0,,,,,440838.5938,2.1868828281489625,2.1331729723100836,False
+41,Sample_41,225,BPC_1_23h_2uM,monoculture,gen-2,BPC (NOM005),,,,1.0,23.0,dose-series,2.0,,,,,1829632.625,9.624101266378087,9.570391410539209,False
+42,Sample_42,222,BPC_1_23h_1uM,monoculture,gen-2,BPC (NOM005),,,,1.0,23.0,dose-series,1.0,,,,,1797250.625,9.429646120173516,9.375936264334637,False
+43,Sample_43,218,BPC_1_23h_0.5uM,monoculture,gen-2,BPC (NOM005),,,,1.0,23.0,dose-series,0.5,,,,,478177.25,2.382412904976031,2.328703049137152,False
+44,Sample_44,215,BPC_1_23h_0uM,monoculture,gen-2,BPC (NOM005),,,,1.0,23.0,dose-series,0.0,,,,,140368.625,0.5812520293458091,0.5275421735069302,False
+45,Sample_45,226,BPC_2_23h_2uM,monoculture,gen-2,BPC (NOM005),,,,2.0,23.0,dose-series,2.0,,,,,1747653.625,9.19418118287929,9.140471327040412,False
+46,Sample_46,223,BPC_2_23h_1uM,monoculture,gen-2,BPC (NOM005),,,,2.0,23.0,dose-series,1.0,,,,,1580213.375,8.276042729835288,8.22233287399641,False
+47,Sample_47,220,BPC_2_23h_0.5uM,monoculture,gen-2,BPC (NOM005),,,,2.0,23.0,dose-series,0.5,,,,,930906.8125,4.798910447478865,4.7452005916399855,False
+48,Sample_48,216,BPC_2_23h_0uM,monoculture,gen-2,BPC (NOM005),,,,2.0,23.0,dose-series,0.0,,,,,104875.25,0.3919357650339835,0.3382259091951046,False
+49,Sample_49,227,BPC_3_23h_2uM,monoculture,gen-2,BPC (NOM005),,,,3.0,23.0,dose-series,2.0,,,,,1604209.125,8.43475013101314,8.38104027517426,False
+50,Sample_50,224,BPC_3_23h_1uM,monoculture,gen-2,BPC (NOM005),,,,3.0,23.0,dose-series,1.0,,,,,1331814.375,6.954050692413837,6.900340836574958,False
+51,Sample_51,221,BPC_3_23h_0.5uM,monoculture,gen-2,BPC (NOM005),,,,3.0,23.0,dose-series,0.5,,,,,403247.9063,1.984906499263138,1.9311966434242591,False
+52,Sample_52,217,BPC_3_23h_0uM,monoculture,gen-2,BPC (NOM005),,,,3.0,23.0,dose-series,0.0,,,,,102939.2734,0.3816100290151349,0.327900173176256,False
+61,Sample_61,231,BPC_1_44h_2uM,monoculture,gen-2,BPC (NOM005),,,,1.0,44.0,dose-series,2.0,,,,,1982572.375,10.517979989017263,10.464270133178385,False
+64,Sample_64,228,BPC_1_44h_0uM,monoculture,gen-2,BPC (NOM005),,,,1.0,44.0,dose-series,0.0,,,,,183766.75,0.8192966862173987,0.7655868303785198,False
+65,Sample_65,232,BPC_2_44h_2uM,monoculture,gen-2,BPC (NOM005),,,,2.0,44.0,dose-series,2.0,,,,,1750277.625,9.280145899389172,9.226436043550294,False
+68,Sample_68,229,BPC_2_44h_0uM,monoculture,gen-2,BPC (NOM005),,,,2.0,44.0,dose-series,0.0,,,,,167061.6094,0.7307252634999929,0.677015407661114,False
+69,Sample_69,233,BPC_3_44h_2uM,monoculture,gen-2,BPC (NOM005),,,,3.0,44.0,dose-series,2.0,,,,,1785627.875,9.486168656265503,9.432458800426625,False
+72,Sample_72,230,BPC_3_44h_0uM,monoculture,gen-2,BPC (NOM005),,,,3.0,44.0,dose-series,0.0,,,,,147221.2031,0.625134540127164,0.5714246842882851,False
+80,Sample_80,206,BPC_1_4h_2uM,monoculture,gen-2,BPC (NOM005),,,,1.0,4.0,kinetic-2uM,2.0,,,,,1276249.5,6.6758887910374645,6.622178935198585,False
+81,Sample_81,207,BPC_2_4h_2uM,monoculture,gen-2,BPC (NOM005),,,,2.0,4.0,kinetic-2uM,2.0,,,,,1263400.875,6.600194982187837,6.546485126348958,False
+82,Sample_82,208,BPC_3_4h_2uM,monoculture,gen-2,BPC (NOM005),,,,3.0,4.0,kinetic-2uM,2.0,,,,,1442061.125,7.550138639165702,7.496428783326823,False
+83,Sample_83,212,BPC_1_16h_2uM,monoculture,gen-2,BPC (NOM005),,,,1.0,16.0,kinetic-2uM,2.0,,,,,1874437.0,9.83706065021887,9.783350794379992,False
+84,Sample_84,213,BPC_2_16h_2uM,monoculture,gen-2,BPC (NOM005),,,,2.0,16.0,kinetic-2uM,2.0,,,,,2410041.0,12.690231825683671,12.636521969844793,False
+85,Sample_85,214,BPC_3_16h_2uM,monoculture,gen-2,BPC (NOM005),,,,3.0,16.0,kinetic-2uM,2.0,,,,,3223983.25,17.027032387771847,16.97332253193297,False
+92,Sample_92,237,BPC_1_65h_2uM,monoculture,gen-2,BPC (NOM005),,,,1.0,65.0,kinetic-2uM,2.0,,,,,2095786.625,11.242680034990844,11.188970179151966,False
+93,Sample_93,238,BPC_2_65h_2uM,monoculture,gen-2,BPC (NOM005),,,,2.0,65.0,kinetic-2uM,2.0,,,,,3152554.0,17.028574040571975,16.974864184733097,False
+94,Sample_94,239,BPC_3_65h_2uM,monoculture,gen-2,BPC (NOM005),,,,3.0,65.0,kinetic-2uM,2.0,,,,,3356788.75,18.178229273102133,18.124519417263254,False
+98,Sample_98,236,BPC_1_63h_0uM,monoculture,gen-2,BPC (NOM005),,,,1.0,63.0,dose-series,0.0,,,,,219437.5469,1.0252540574208375,0.9715442015819586,False
+102,Sample_102,234,BPC_2_63h_0uM,monoculture,gen-2,BPC (NOM005),,,,2.0,63.0,dose-series,0.0,,,,,162141.4063,0.7108085288737989,0.65709867303492,False
+106,Sample_106,235,BPC_3_63h_0uM,monoculture,gen-2,BPC (NOM005),,,,3.0,63.0,dose-series,0.0,,,,,173699.0469,0.7750171262442822,0.7213072704054033,False
+114,Sample_114,163,NC_1_4h_0uM,NC,,,,,,1.0,4.0,standard,,,,,,50548.0938,0.1265223415036107,0.0728124856647318,True
+115,Sample_115,164,BPC_immidiate_4h_2uM,monoculture,gen-2,BPC (NOM005),,,,,4.0,immediate,2.0,,,,,122630.8125,0.5443425046776011,0.49063264883872226,False
+116,Sample_116,165,BPC:empty_1:1_4h_0uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,4.0,standard,0.0,,,,,34873.418,0.034834430798944,0.0,True
+117,Sample_117,166,BPC:empty_1:1_4h_2uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,4.0,standard,2.0,,,,,46172.9258,0.0998676259044132,0.0461577700655343,True
+123,Sample_123,182,BPC:empty_1:1_12h_0uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,12.0,standard,0.0,,,,,86141.2266,0.3152001961029281,0.2614903402640492,False
+124,Sample_124,183,BPC:empty_1:1_12h_2uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,12.0,standard,2.0,,,,,2353587.75,12.9841009693764,12.930391113537521,False
+125,Sample_125,184,NC_1_12h_0uM,NC,,,,,,1.0,12.0,standard,,,,,,31431.3887,0.0080416733767059,0.0,True
+128,Sample_128,38,BPC:MG_controller_1:1_12h_2uM_CHL,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,,12.0,standard,2.0,,,,,1687402.625,7.734051504957467,7.680341649118588,False
+129,Sample_129,167,NC_1_24h_0uM,NC,,,,,,1.0,24.0,standard,,,,,,44537.4492,0.0899760876306122,0.0362662317917333,True
+130,Sample_130,168,BPC:empty_1:1_24h_0uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,24.0,standard,0.0,,,,,118702.5547,0.517044116543728,0.46333426070484907,False
+131,Sample_131,169,BPC:empty_1:1_24h_2uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,24.0,standard,2.0,,,,,4571179.5,26.135315606485232,26.081605750646354,False
+134,Sample_134,172,BPC_immidiate_24h_2uM,monoculture,gen-2,BPC (NOM005),,,,,24.0,immediate,2.0,,,,,1874270.0,10.555605655675866,10.501895799836987,False
+138,Sample_138,175,NC_1_48h_0uM,NC,,,,,,1.0,48.0,standard,,,,,,37568.1133,0.046411072160112,0.0,True
+139,Sample_139,176,BPC:empty_1:1_48h_0uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,48.0,standard,0.0,,,,,152793.7969,0.6997519654495036,0.6460421096106247,False
+140,Sample_140,178,BPC:empty_1:1_48h_2uM,co-culture,gen-2,BPC (NOM005),empty,1:1,1:1,,48.0,standard,2.0,,,,,6064285.5,34.0937275212594,34.04001766542052,False
+143,Sample_143,181,BPC_immidiate_48h_2uM,monoculture,gen-2,BPC (NOM005),,,,,48.0,immediate,2.0,,,,,3212040.75,17.860479894135473,17.806770038296595,False
+147,Sample_147,21,BPC_2:MG_controller_1:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,24.0,standard,,12.5,,,,69543.8203,0.164326197321309,0.11061634148243009,True
+148,Sample_148,18,BPC_2:MG_controller_1:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,24.0,standard,,0.0,,,,37762.9531,0.0128648309528798,0.0,True
+149,Sample_149,46,BPC_2:MG_controller_2:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,24.0,standard,,12.5,,,,53248.0313,0.0803413830238802,0.026631527185001308,True
+150,Sample_150,43,BPC_2:MG_controller_2:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,24.0,standard,,0.0,,,,34314.6172,-0.0073323082809989,0.0,True
+151,Sample_151,22,BPC_3:MG_controller_1:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,24.0,standard,,12.5,,,,76483.2734,0.1972467228641427,0.1435368670252638,True
+152,Sample_152,19,BPC_3:MG_controller_1:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,24.0,standard,,0.0,,,,56744.3555,0.1034067136114521,0.0496968577725732,True
+153,Sample_153,47,BPC_3:MG_controller_2:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,24.0,standard,,12.5,,,,52577.5352,0.0770903329115273,0.023380477072648398,True
+154,Sample_154,44,BPC_3:MG_controller_2:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,24.0,standard,,0.0,,,,37936.2539,0.0093987904512185,0.0,True
+155,Sample_155,173,BPC_immidiate_24h_2uM,monoculture,gen-2,BPC (NOM005),,,,,24.0,immediate,2.0,,,,,1676723.125,9.40618448811452,9.35247463227564,False
+156,Sample_156,174,BPC_immidiate_24h_2uM,monoculture,gen-2,BPC (NOM005),,,,,24.0,immediate,2.0,,,,,1616270.375,9.04214071672786,8.98843086088898,False
+157,Sample_157,116,BPC_1:MG_OL_1:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,4.0,standard,,12.5,,,,106383.8125,0.420062280332758,0.3663524244938791,False
+158,Sample_158,112,BPC_1:MG_OL_1:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,4.0,standard,,0.0,,,,37065.4023,0.0345264201121819,0.0,True
+159,Sample_159,141,BPC_1:MG_OL_2:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,4.0,standard,,12.5,,,,123937.6016,0.5578510980609667,0.5041412422220878,False
+160,Sample_160,138,BPC_1:MG_OL_2:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,4.0,standard,,0.0,,,,38777.957,0.0588823308297477,0.0051724749908688,True
+161,Sample_161,117,BPC_2:MG_OL_1:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,4.0,standard,,12.5,,,,67249.6797,0.2052974299273194,0.15158757408844048,True
+162,Sample_162,113,BPC_2:MG_OL_1:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,4.0,standard,,0.0,,,,34402.1914,0.0207114670437314,0.0,True
+163,Sample_163,142,BPC_2:MG_OL_2:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,4.0,standard,,12.5,,,,71944.0469,0.2540578071235526,0.2003479512846737,True
+164,Sample_164,139,BPC_2:MG_OL_2:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,4.0,standard,,0.0,,,,50210.8164,0.1259067582581451,0.0721969024192662,True
+165,Sample_165,118,BPC_3:MG_OL_1:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,4.0,standard,,12.5,,,,95288.3125,0.3623692765020787,0.3086594206631998,False
+166,Sample_166,115,BPC_3:MG_OL_1:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,4.0,standard,,0.0,,,,35636.5391,0.0288397797063544,0.0,True
+167,Sample_167,143,BPC_3:MG_OL_2:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,4.0,standard,,12.5,,,,127752.6875,0.5814180913006888,0.5277082354618099,False
+168,Sample_168,140,BPC_3:MG_OL_2:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,4.0,standard,,0.0,,,,35208.6406,0.038564205993837,0.0,True
+169,Sample_169,14,BPC_2:MG_controller_1:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,4.0,standard,,12.5,,,,53397.3008,0.086671751114897,0.0329618952760181,True
+170,Sample_170,11,BPC_2:MG_controller_1:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,4.0,standard,,0.0,,,,36568.668,0.0057308693806008,0.0,True
+171,Sample_171,41,BPC_2:MG_controller_2:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,4.0,standard,,12.5,,,,59937.8906,0.1125564495535992,0.0588465937147203,True
+172,Sample_172,39,BPC_2:MG_controller_2:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,4.0,standard,,0.0,,,,40531.0313,0.0223705441839374,0.0,True
+173,Sample_173,15,BPC_3:MG_controller_1:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,4.0,standard,,12.5,,,,61064.0117,0.1234539739144355,0.0697441180755566,True
+174,Sample_174,12,BPC_3:MG_controller_1:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,4.0,standard,,0.0,,,,37659.3477,0.0112691929072357,0.0,True
+175,Sample_175,42,BPC_3:MG_controller_2:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,4.0,standard,,12.5,,,,60514.6133,0.114980207572692,0.06127035173381311,True
+176,Sample_176,40,BPC_3:MG_controller_2:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,4.0,standard,,0.0,,,,41272.9844,0.0256338525462952,0.0,True
+179,Sample_179,55,BPC_4:MG_controller_2:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,4.0,48.0,standard,,12.5,,,,85481.2188,0.2296555104219056,0.1759456545830267,True
+180,Sample_180,52,BPC_4:MG_controller_2:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,4.0,48.0,standard,,0.0,,,,57293.6758,0.0986613966686096,0.0449515408297307,True
+185,Sample_185,122,BPC_1:MG_OL_1:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,24.0,standard,,12.5,,,,524889.0625,2.7869518883881,2.7332420325492213,False
+186,Sample_186,127,BPC_1:MG_OL_1:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,24.0,standard,,0.0,,,,220484.6719,1.0910506213914417,1.0373407655525628,False
+187,Sample_187,147,BPC_1:MG_OL_2:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,24.0,standard,,12.5,,,,997074.25,5.686617941568528,5.632908085729649,False
+188,Sample_188,144,BPC_1:MG_OL_2:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,24.0,standard,,0.0,,,,353795.0,1.9073617830269003,1.8536519271880214,False
+189,Sample_189,123,BPC_2:MG_OL_1:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,24.0,standard,,12.5,,,,701074.1875,3.790223196506078,3.7365133406671993,False
+190,Sample_190,120,BPC_2:MG_OL_1:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,24.0,standard,,0.0,,,,231978.5469,1.130394273063174,1.076684417224295,False
+191,Sample_191,148,BPC_2:MG_OL_2:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,24.0,standard,,12.5,,,,1278014.125,7.337316072812269,7.283606216973389,False
+192,Sample_192,145,BPC_2:MG_OL_2:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,24.0,standard,,0.0,,,,387741.125,2.1076231191132773,2.0539132632743984,False
+193,Sample_193,124,BPC_3:MG_OL_1:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,24.0,standard,,12.5,,,,673803.5,3.647207671872167,3.593497816033288,False
+194,Sample_194,121,BPC_3:MG_OL_1:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,24.0,standard,,0.0,,,,175234.9219,0.8160540999952569,0.762344244156378,False
+195,Sample_195,149,BPC_3:MG_OL_2:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,24.0,standard,,12.5,,,,1097599.75,6.278279023280636,6.224569167441756,False
+196,Sample_196,146,BPC_3:MG_OL_2:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,24.0,standard,,0.0,,,,353791.6563,1.9093008243231628,1.855590968484284,False
+199,Sample_199,48,BPC_2:MG_controller_2:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,24.0,standard,,12.5,,,,344025.5938,1.4305278455714907,1.3768179897326118,False
+200,Sample_200,45,BPC_2:MG_controller_2:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,24.0,standard,,0.0,,,,57046.6992,0.0981700906122874,0.044460234773408505,True
+205,Sample_205,128,BPC_1:MG_OL_1:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,48.0,standard,,12.5,,,,764230.25,4.204942075526303,4.151232219687424,False
+206,Sample_206,125,BPC_1:MG_OL_1:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,48.0,standard,,0.0,,,,277181.2813,1.4062881580238151,1.3525783021849362,False
+207,Sample_207,153,BPC_1:MG_OL_2:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,48.0,standard,,12.5,,,,1353694.25,7.774797971893258,7.7210881160543785,False
+208,Sample_208,150,BPC_1:MG_OL_2:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,48.0,standard,,0.0,,,,430788.6563,2.362382407270184,2.308672551431305,False
+209,Sample_209,129,BPC_2:MG_OL_1:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,48.0,standard,,12.5,,,,1205503.375,6.7459344617044845,6.692224605865605,False
+210,Sample_210,126,BPC_2:MG_OL_1:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,48.0,standard,,0.0,,,,233149.8594,1.1598894682787002,1.1061796124398213,False
+211,Sample_211,154,BPC_2:MG_OL_2:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,48.0,standard,,12.5,,,,1760052.375,10.15360025102759,10.099890395188712,False
+212,Sample_212,151,BPC_2:MG_OL_2:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,48.0,standard,,0.0,,,,457882.6563,2.521005754261895,2.467295898423016,False
+213,Sample_213,130,BPC_3:MG_OL_1:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,48.0,standard,,12.5,,,,994242.8125,5.5474561369083,5.493746281069421,False
+214,Sample_214,119,BPC_3:MG_OL_1:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,48.0,standard,,0.0,,,,242464.0469,1.184719834180075,1.1310099783411962,False
+215,Sample_215,155,BPC_3:MG_OL_2:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,48.0,standard,,12.5,,,,1612662.0,9.283480881628968,9.22977102579009,False
+216,Sample_216,152,BPC_3:MG_OL_2:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,48.0,standard,,0.0,,,,504667.9063,2.794823819048787,2.741113963209908,False
+217,Sample_217,28,BPC_2:MG_controller_1:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,48.0,standard,,12.5,,,,268502.7188,1.1055584567407182,1.0518486009018393,False
+218,Sample_218,25,BPC_2:MG_controller_1:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,48.0,standard,,0.0,,,,92926.9375,0.2746468520293348,0.22093699619045593,True
+219,Sample_219,53,BPC_2:MG_controller_2:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,48.0,standard,,12.5,,,,393023.3438,1.6566692568349992,1.6029594009961203,False
+220,Sample_220,49,BPC_2:MG_controller_2:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,48.0,standard,,0.0,,,,75266.8359,0.1822277413966509,0.128517885557772,True
+221,Sample_221,29,BPC_3:MG_controller_1:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,48.0,standard,,12.5,,,,193730.375,0.7500581097176197,0.6963482538787408,False
+222,Sample_222,26,BPC_3:MG_controller_1:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,48.0,standard,,0.0,,,,78383.3672,0.2051437232286647,0.15143386738978581,True
+223,Sample_223,54,BPC_3:MG_controller_2:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,48.0,standard,,12.5,,,,321656.0,1.3257224537134775,1.2720125978745986,False
+224,Sample_224,50,BPC_3:MG_controller_2:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,48.0,standard,,0.0,,,,89049.6016,0.2461076448107384,0.1923977889718595,True
+225,Sample_225,187,C4_1_A_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,1.0,24.0,standard,,,16.25,50.0,A,1946572.375,10.614953490513107,10.561243634674229,False
+226,Sample_226,188,C4_2_A_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,2.0,24.0,standard,,,16.25,50.0,A,2084562.0,11.354534619084824,11.300824763245945,False
+227,Sample_227,189,C4_3_A_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,3.0,24.0,standard,,,16.25,50.0,A,1860302.0,10.093237856098602,10.039528000259724,False
+228,Sample_228,190,C4_1_B_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,1.0,24.0,standard,,,16.25,0.0,B,516736.4063,2.6768928631934963,2.6231830073546174,False
+229,Sample_229,191,C4_2_B_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,2.0,24.0,standard,,,16.25,0.0,B,488726.75,2.5172065949776514,2.4634967391387725,False
+230,Sample_230,192,C4_3_B_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,3.0,24.0,standard,,,16.25,0.0,B,833484.1875,4.401618941519826,4.347909085680946,False
+231,Sample_231,193,C4_1_C_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,1.0,24.0,standard,,,0.0,50.0,C,1091878.5,5.806228450439835,5.752518594600955,False
+232,Sample_232,194,C4_2_C_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,2.0,24.0,standard,,,0.0,50.0,C,1509226.5,8.073550019562632,8.019840163723753,False
+233,Sample_233,195,C4_3_C_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,3.0,24.0,standard,,,0.0,50.0,C,1274983.5,6.781469622711082,6.727759766872203,False
+234,Sample_234,196,C4_1_D_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,1.0,24.0,standard,,,0.0,0.0,D,428898.2813,2.1660401517788146,2.1123302959399357,False
+235,Sample_235,197,C4_2_D_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,2.0,24.0,standard,,,0.0,0.0,D,533005.5625,2.727279394492512,2.6735695386536333,False
+236,Sample_236,199,C4_3_D_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,3.0,24.0,standard,,,0.0,0.0,D,484842.3438,2.4569455082424176,2.4032356524035388,False
+237,Sample_237,200,C4_1_E_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,1.0,24.0,standard,,,130.0,100.0,E,2019480.625,10.745835872024196,10.692126016185318,False
+238,Sample_238,201,C4_2_E_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,2.0,24.0,standard,,,130.0,100.0,E,2056673.625,10.930185072451597,10.876475216612718,False
+239,Sample_239,202,C4_3_E_24h,monoculture,gen-1,"C4 (BP, NOM006)",,,,3.0,24.0,standard,,,130.0,100.0,E,1648331.875,8.714208784108829,8.66049892826995,False
+240,Sample_240,65,BPC_1:MG_controller_4:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,4.0,standard,,12.5,,,,42939.625,0.0339385261053958,0.0,True
+241,Sample_241,66,BPC_2:MG_controller_4:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,4.0,standard,,12.5,,,,80769.1797,0.2117160024542088,0.1580061466153299,True
+242,Sample_242,67,BPC_3:MG_controller_4:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,4.0,standard,,12.5,,,,64951.4805,0.1380048270226368,0.08429497118375791,True
+243,Sample_243,62,BPC_1:MG_controller_4:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,4.0,standard,,0.0,,,,22715.7246,-0.061206861652256,0.0,True
+244,Sample_244,63,BPC_2:MG_controller_4:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,4.0,standard,,0.0,,,,26737.3516,-0.0422942566036724,0.0,True
+245,Sample_245,64,BPC_3:MG_controller_4:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,4.0,standard,,0.0,,,,31325.7363,-0.0206698386229991,0.0,True
+246,Sample_246,90,BPC_1:MG_controller_8:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,4.0,standard,,12.5,,,,46817.0352,0.0671998539504289,0.013489998111550008,True
+247,Sample_247,91,BPC_2:MG_controller_8:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,4.0,standard,,12.5,,,,60244.4258,0.1355217771394136,0.0818119213005347,True
+248,Sample_248,92,BPC_3:MG_controller_8:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,4.0,standard,,12.5,,,,63216.4219,0.1516219804653837,0.0979121246265048,True
+249,Sample_249,87,BPC_1:MG_controller_8:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,4.0,standard,,0.0,,,,51693.5117,0.0888964708678794,0.0351866150290005,True
+250,Sample_250,88,BPC_2:MG_controller_8:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,4.0,standard,,0.0,,,,30576.5293,-0.0151948827052142,0.0,True
+251,Sample_251,89,BPC_3:MG_controller_8:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,4.0,standard,,0.0,,,,31189.2109,-0.0116020542131077,0.0,True
+252,Sample_252,71,BPC_1:MG_controller_4:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,24.0,standard,,12.5,,,,269157.2188,1.1071921497210675,1.0534822938821886,False
+253,Sample_253,73,BPC_2:MG_controller_4:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,24.0,standard,,12.5,,,,590995.625,2.643402859316531,2.589693003477652,False
+254,Sample_254,74,BPC_3:MG_controller_4:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,24.0,standard,,12.5,,,,538285.8125,2.398772699826611,2.345062843987732,False
+255,Sample_255,68,BPC_1:MG_controller_4:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,24.0,standard,,0.0,,,,61249.0039,0.1211065007581789,0.0673966449193,True
+256,Sample_256,69,BPC_2:MG_controller_4:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,24.0,standard,,0.0,,,,86801.8125,0.2421412476289652,0.18843139179008628,True
+257,Sample_257,70,BPC_3:MG_controller_4:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,24.0,standard,,0.0,,,,108230.0078,0.344189042303541,0.29047918646466214,False
+258,Sample_258,97,BPC_1:MG_controller_8:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,24.0,standard,,12.5,,,,328792.625,1.5225626261268428,1.468852770287964,False
+259,Sample_259,98,BPC_2:MG_controller_8:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,24.0,standard,,12.5,,,,758783.0,3.747431576409925,3.693721720571046,False
+260,Sample_260,99,BPC_3:MG_controller_8:1_24h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,24.0,standard,,12.5,,,,731556.3125,3.621559887740821,3.567850031901942,False
+261,Sample_261,94,BPC_1:MG_controller_8:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,24.0,standard,,0.0,,,,101461.3203,0.3483291700368123,0.2946193141979334,False
+262,Sample_262,95,BPC_2:MG_controller_8:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,24.0,standard,,0.0,,,,155847.2344,0.6276603664691469,0.573950510630268,False
+263,Sample_263,96,BPC_3:MG_controller_8:1_24h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,24.0,standard,,0.0,,,,149258.5938,0.5969549706377018,0.5432451147988229,False
+264,Sample_264,78,BPC_1:MG_controller_4:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,48.0,standard,,12.5,,,,326807.9063,1.4069212071017927,1.3532113512629138,False
+265,Sample_265,79,BPC_2:MG_controller_4:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,48.0,standard,,12.5,,,,629529.4375,2.873587571293984,2.819877715455105,False
+266,Sample_266,80,BPC_3:MG_controller_4:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,48.0,standard,,12.5,,,,857687.9375,3.987696020242137,3.933986164403258,False
+267,Sample_267,75,BPC_1:MG_controller_4:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,48.0,standard,,0.0,,,,84332.3125,0.2357924394045759,0.182082583565697,True
+268,Sample_268,76,BPC_2:MG_controller_4:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,48.0,standard,,0.0,,,,131054.0078,0.4606578790939625,0.4069480232550836,False
+269,Sample_269,77,BPC_3:MG_controller_4:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,48.0,standard,,0.0,,,,184039.8125,0.7168373224838271,0.6631274666449483,False
+270,Sample_270,103,BPC_1:MG_controller_8:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,48.0,standard,,12.5,,,,418076.375,2.0318699680314114,1.9781601121925325,False
+271,Sample_271,104,BPC_2:MG_controller_8:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,48.0,standard,,12.5,,,,1053856.625,5.397567442313204,5.343857586474325,False
+272,Sample_272,105,BPC_3:MG_controller_8:1_48h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,48.0,standard,,12.5,,,,1124727.125,5.794772246433108,5.741062390594228,False
+273,Sample_273,100,BPC_1:MG_controller_8:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,48.0,standard,,0.0,,,,152704.375,0.6267271082528396,0.5730172524139607,False
+274,Sample_274,101,BPC_2:MG_controller_8:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,48.0,standard,,0.0,,,,252839.5469,1.152449600683854,1.0987397448449752,False
+275,Sample_275,102,BPC_3:MG_controller_8:1_48h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,48.0,standard,,0.0,,,,227976.0469,1.0273046701805837,0.9735948143417048,False
+276,Sample_276,84,BPC_1:MG_controller_4:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,72.0,standard,,12.5,,,,396502.4063,1.7775331885247765,1.7238233326858976,False
+277,Sample_277,85,BPC_2:MG_controller_4:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,72.0,standard,,12.5,,,,950909.9375,4.512071390054127,4.458361534215248,False
+278,Sample_278,86,BPC_3:MG_controller_4:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,72.0,standard,,12.5,,,,876472.6875,4.160230051714129,4.10652019587525,False
+279,Sample_279,81,BPC_1:MG_controller_4:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,1.0,72.0,standard,,0.0,,,,96282.1484,0.3006112776930623,0.2469014218541834,True
+280,Sample_280,82,BPC_2:MG_controller_4:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,2.0,72.0,standard,,0.0,,,,153153.125,0.5792175574171224,0.5255077015782436,False
+281,Sample_281,83,BPC_3:MG_controller_4:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,4:1,1:4,3.0,72.0,standard,,0.0,,,,198376.4531,0.8026607997777474,0.7489509439388685,False
+282,Sample_282,109,BPC_1:MG_controller_8:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,72.0,standard,,12.5,,,,619002.9375,3.164467824710256,3.110757968871377,False
+283,Sample_283,110,BPC_2:MG_controller_8:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,72.0,standard,,12.5,,,,1164396.875,6.123466000764552,6.069756144925672,False
+284,Sample_284,111,BPC_3:MG_controller_8:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,72.0,standard,,12.5,,,,1301671.5,6.891222784001309,6.83751292816243,False
+285,Sample_285,106,BPC_1:MG_controller_8:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,1.0,72.0,standard,,0.0,,,,210760.8906,0.9543093953874032,0.9005995395485243,False
+286,Sample_286,107,BPC_2:MG_controller_8:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,2.0,72.0,standard,,0.0,,,,355170.6563,1.7299994004636616,1.6762895446247827,False
+287,Sample_287,108,BPC_3:MG_controller_8:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,8:1,1:8,3.0,72.0,standard,,0.0,,,,269896.9063,1.27999174512264,1.226281889283761,False
+289,Sample_289,36,BPC_2:MG_controller_1:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,72.0,standard,,12.5,,,,145838.6406,0.5173102184104382,0.46360036257155934,False
+290,Sample_290,37,BPC_3:MG_controller_1:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,72.0,standard,,12.5,,,,138140.3594,0.4803957523481557,0.4266858965092768,False
+292,Sample_292,33,BPC_2:MG_controller_1:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,2.0,72.0,standard,,0.0,,,,67813.3984,0.1522861177115607,0.0985762618726818,True
+293,Sample_293,34,BPC_3:MG_controller_1:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,1:1,1:1,3.0,72.0,standard,,0.0,,,,67512.2188,0.1504648781978454,0.0967550223589665,True
+294,Sample_294,59,BPC_1:MG_controller_2:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,1.0,72.0,standard,,12.5,,,,382143.1563,1.6108718550518135,1.5571619992129346,False
+295,Sample_295,60,BPC_2:MG_controller_2:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,72.0,standard,,12.5,,,,330961.1875,1.3740149589040982,1.3203051030652193,False
+296,Sample_296,61,BPC_3:MG_controller_2:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,72.0,standard,,12.5,,,,301031.2188,1.2359695222479736,1.1822596664090947,False
+297,Sample_297,56,BPC_1:MG_controller_2:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,1.0,72.0,standard,,0.0,,,,83168.6328,0.2190670087835702,0.16535715294469128,True
+298,Sample_298,57,BPC_2:MG_controller_2:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,2.0,72.0,standard,,0.0,,,,80499.625,0.2068563092049289,0.15314645336604998,True
+299,Sample_299,58,BPC_3:MG_controller_2:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,3.0,72.0,standard,,0.0,,,,80637.6172,0.2077255748698915,0.15401571903101258,True
+300,Sample_300,134,BPC_1:MG_OL_1:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,72.0,standard,,12.5,,,,662493.5625,3.671381173646128,3.617671317807249,False
+301,Sample_301,136,BPC_2:MG_OL_1:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,72.0,standard,,12.5,,,,703157.1875,3.9206218768827337,3.866912021043855,False
+302,Sample_302,137,BPC_3:MG_OL_1:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,72.0,standard,,12.5,,,,713921.5,3.989408029270497,3.9356981734316183,False
+303,Sample_303,131,BPC_1:MG_OL_1:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,1.0,72.0,standard,,0.0,,,,108126.4141,0.4556344550208855,0.4019245991820066,False
+304,Sample_304,132,BPC_2:MG_OL_1:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,2.0,72.0,standard,,0.0,,,,108667.2734,0.4600447271688582,0.4063348713299793,False
+305,Sample_305,133,BPC_3:MG_OL_1:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,1:1,1:1,3.0,72.0,standard,,0.0,,,,109996.2734,0.4689586570697319,0.415248801230853,False
+306,Sample_306,160,BPC_1:MG_OL_2:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,72.0,standard,,12.5,,,,305691.6563,1.6160088310279146,1.5622989751890357,False
+307,Sample_307,161,BPC_2:MG_OL_2:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,72.0,standard,,12.5,,,,387185.125,2.088668604590296,2.034958748751417,False
+308,Sample_308,162,BPC_3:MG_OL_2:1_72h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,72.0,standard,,12.5,,,,346703.4688,1.850198341983088,1.7964884861442092,False
+309,Sample_309,157,BPC_1:MG_OL_2:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,1.0,72.0,standard,,0.0,,,,72730.8203,0.2583632904834836,0.20465343464460473,True
+310,Sample_310,158,BPC_2:MG_OL_2:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,2.0,72.0,standard,,0.0,,,,73582.9922,0.262951839800589,0.20924198396171012,True
+311,Sample_311,159,BPC_3:MG_OL_2:1_72h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_OL,2:1,1:2,3.0,72.0,standard,,0.0,,,,68202.5391,0.2310916984915199,0.177381842652641,True
+312,Sample_312,241,BPC_1:MG_controller_2:1_4h_12.5uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,1.0,4.0,standard,,12.5,,,,55367.3398,0.1366002073017639,0.082890351462885,True
+313,Sample_313,242,BPC_1:MG_controller_2:1_4h_0uM_Heme,co-culture,gen-2,BPC (NOM005),MG_controller,2:1,1:2,1.0,4.0,standard,,0.0,,,,21883.2559,-0.0468841884719489,0.0,True
+314,Sample_314,170,BPC_immidiate_4h_2uM,monoculture,gen-2,BPC (NOM005),,,,,4.0,immediate,2.0,,,,,194191.4219,0.948094858849638,0.8943850030107591,False
+315,Sample_315,186,BPC_immidiate_4h_2uM,monoculture,gen-2,BPC (NOM005),,,,,4.0,immediate,2.0,,,,,194078.5156,0.9101402294290508,0.8564303735901719,False
+316,Sample_316,171,BPC_immidiate_48h_2uM,monoculture,gen-2,BPC (NOM005),,,,,48.0,immediate,2.0,,,,,3459473.75,19.6635486746168,19.60983881877792,False
+317,Sample_317,179,BPC_immidiate_48h_2uM,monoculture,gen-2,BPC (NOM005),,,,,48.0,immediate,2.0,,,,,3434893.0,19.196323034792133,19.142613178953255,False
+318,Sample_318,180,NC_1_0arabinose0atc_24h,NC,,,,,,1.0,24.0,standard,,,0.0,0.0,,56796.0273,0.1522711097994125,0.0985612539605336,True
+319,Sample_319,185,NC_2_0arabinose0atc_24h,NC,,,,,,2.0,24.0,standard,,,0.0,0.0,,42572.1563,0.0696353057880859,0.015925449949207,True
+320,Sample_320,243,NC_3_4h_0uM,NC,,,,,,3.0,4.0,standard,,,,,,19144.3379,-0.0617282950679658,0.0,True
+321,Sample_321,244,NC_4_4h_0uM,NC,,,,,,4.0,4.0,standard,,,,,,19940.3105,-0.0571186099620773,0.0,True
+322,Sample_322,245,NC_5_4h_0uM,NC,,,,,,5.0,4.0,standard,,,,,,19752.4844,-0.0579341076677841,0.0,True
